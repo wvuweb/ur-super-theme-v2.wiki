@@ -1,4 +1,4 @@
-We created a CleanSlate theme that contains a new set of [brand patterns](http://patterns.wvu.edu/). These patterns can be added to individual pages dynamically through CleanSlate. This will minimize efforts when creating a new theme in CleanSlate and streamline the approval process. To view available options, check out the [demo site](http://supertheme.wvu.edu).
+We created a CleanSlate theme that contains a new set of [brand patterns](http://patterns.wvu.edu/). These patterns can be added to individual pages dynamically through CleanSlate. This will minimize efforts when creating a new theme in CleanSlate and streamline the approval process. To view available options, check out the [demo site](http://supertheme.sandbox.wvu.edu).
 
 ## How this works:
 
