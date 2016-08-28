@@ -3,10 +3,9 @@ We created a CleanSlate theme that contains a new set of [brand patterns](http:/
 ## How this works:
 
 1. [Request a site](http://cleanslatecms.wvu.edu/how-to/theme-development/getting-started-guide/request) in CleanSlate. Make sure to say you want the Super Theme option.
-2. Go to town customizing your site.
+2. UR - Digital will make you a copy of the Super Theme and apply it to your site. You can then either leave your new theme as-is or make minor tweaks as needed.
 3. [Submit your .sandbox URL](http://webstandards.wvu.edu/designers-developers) to ConceptBoard for approval by UR - Digital.
-4. UR - Digital will make you a copy of the Super Theme and apply it to your site. This process will be seamless to you. You can then either leave your new theme as-is or make minor tweaks as needed.
-5. Once approved by UR - Digital, [request a URL](http://webstandards.wvu.edu/designers-developers/requesting-a-url).
+4. Once approved by UR - Digital, [request a URL](http://webstandards.wvu.edu/designers-developers/requesting-a-url).
 
 ## Drawbacks
 
