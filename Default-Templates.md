@@ -24,4 +24,4 @@ This pulls in a masthead, nav, and whatever you want below in ```slot_01``` - ``
 
 ## Profile
 
-Enter a title, quote, and bio. Then use with a ```profile```, ```profile-index```, ```featurette```, or ```testimonial``` pattern to pull in data on another page. These patterns will cycle through a parent's children and display a listing of each desired profiles. View example.
+Enter a title, quote, and bio. Then use with a ```profile```, ```profile-index```, ```featurette```, or ```testimonial``` pattern to pull in data on another page. These patterns will cycle through a parent's children and display a listing of each desired profile. View example.
