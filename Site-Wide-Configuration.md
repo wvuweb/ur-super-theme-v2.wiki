@@ -50,7 +50,12 @@ Go to your dashboard, then click Settings, then click the Data tab. The followin
       <td>Use this if you want colored buttons to show up in either your masthead or
         nav bar. This is the text of the button.</td>
     </tr>
-
+    <tr>
+      <td>
+        <code>bgcolor_footer</code>
+      </td>
+      <td>Set your footer color here.</td>
+    </tr>
     <tr>
       <td>
         <code>calendar_url</code>
