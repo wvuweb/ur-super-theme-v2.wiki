@@ -43,6 +43,12 @@ In the custom data for each page, there are 10 “slots,” each designated to h
     </tr>
     <tr>
       <td>
+        <code>backpage_main</code>
+      </td>
+      <td>Set to <code>false</code> if you wish to remove the backpage region from a backpage template.</td>
+    </tr>
+    <tr>
+      <td>
         <code>bgcolor_adverts</code>
       </td>
       <td>Sets the background color for
