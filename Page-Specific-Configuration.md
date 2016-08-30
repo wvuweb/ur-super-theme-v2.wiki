@@ -1,6 +1,6 @@
 Choose which patterns show up on a given page by simply entering the pattern name into the custom data in the page properties.
 
-In the custom data for each page, there are 10 “slots,” each designated to house a pattern. You can tell CleanSlate which pattern to use in each slot. Have as many or as few slots as you want (up to 7) and put them into whatever order you want.
+In the custom data for each page, there are 10 “slots,” each designated to house a pattern. You can tell CleanSlate which pattern to use in each slot. Have as many or as few slots as you want (up to 10) and put them into whatever order you want.
 
 <table>
   <tbody>
