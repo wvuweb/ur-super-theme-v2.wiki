@@ -341,6 +341,7 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       </td>
       <td>This is where you insert your patterns.</td>
     </tr>
+<!--
     <tr>
       <td>
         <code>testimonials_id</code>
@@ -348,6 +349,7 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       <td>The ID of the parent page of a set of testimonials. Use the testimonials pattern
         to loop through its children and pull relevant info.</td>
     </tr>
+-->
     <tr>
       <td>
         <code>thumbnail_alt</code>
