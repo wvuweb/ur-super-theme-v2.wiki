@@ -14,4 +14,4 @@ We created a CleanSlate theme that contains a new set of [brand patterns](http:/
 
 ## Drawbacks
 
-The Super Theme will never be as fast as a custom theme made with [Brand Patterns](http://patterns.wvu.edu/). There is extra logic and a heavier CSS file in the Super Theme, as styles for all patterns are loaded no matter what. When using the Super Theme, there is a tradeoff between performance and convenience.
+The Super Theme will never be as fast as a custom theme made with [Brand Patterns](http://patterns.wvu.edu/). There is extra logic and a heavier CSS file in the Super Theme, as configuration is handled via page data in the CMS rather than hard-coded into your templates, and styles for all patterns are loaded no matter what. When using the Super Theme, there is a tradeoff between performance and convenience.
