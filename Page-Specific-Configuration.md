@@ -173,12 +173,14 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       </td>
       <td>Sets the background color for social-media pattern.</td>
     </tr>
+<!--
     <tr>
       <td>
         <code>bgcolor_testimonials</code>
       </td>
       <td>Sets the background color for testmonials pattern.</td>
     </tr>
+-->
     <tr>
       <td>
         <code>bgcolor_triptych</code>
