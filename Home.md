@@ -2,7 +2,7 @@ We created a CleanSlate theme that contains a new set of [brand patterns](http:/
 
 ## Who is this for?
 
-1. This is useful when you need to get a site up quickly or need to make a site that closely matches the available patterns in the Super Theme. It will speed up approval process (see below). 
+1. You need to get a site up quickly and your needs closely match the available patterns in the Super Theme. Using the Super Theme will not only make it faster to build the site, but speed up approval process (see below). 
 2. If you don't have the technical knowledge or resources to build a site using [Brand Patterns](https://patterns.wvu.edu).
 
 ## How this works:
