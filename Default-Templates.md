@@ -20,7 +20,7 @@ Standard blog article template. [View example](http://supertheme.sandbox.wvu.edu
 
 ## Frontpage
 
-This pulls in a masthead, nav, and whatever you want below in ```slot_01``` - ```slot_10```. [View example](http://superthemetwo.sandbox.wvu.edu/templates/front-page).
+This pulls in a masthead, nav, and whatever you want below in ```slot_01``` - ```slot_10```. [View example](http://supertheme.sandbox.wvu.edu/templates/front-page).
 
 ## Profile
 
