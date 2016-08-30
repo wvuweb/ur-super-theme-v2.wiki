@@ -1,4 +1,9 @@
-We created a CleanSlate theme that contains a new set of [brand patterns](http://patterns.wvu.edu/). These patterns can be added to individual pages dynamically through CleanSlate. This will minimize efforts when creating a new theme in CleanSlate and streamline the approval process. This is useful when you need to get a site up quickly, or need to make a site that closely matches the available patterns in the Super Theme. To view available options, check out the [demo site](http://supertheme.sandbox.wvu.edu).
+We created a CleanSlate theme that contains a new set of [brand patterns](http://patterns.wvu.edu/). These patterns can be added to individual pages dynamically through CleanSlate. To view available options, check out the [demo site](http://supertheme.sandbox.wvu.edu).
+
+## Who is this for?
+
+1. This is useful when you need to get a site up quickly or need to make a site that closely matches the available patterns in the Super Theme. It will speed up approval process (see below). 
+2. If you don't have the technical knowledge or resources to build a site using [Brand Patterns](https://patterns.wvu.edu).
 
 ## How this works:
 
@@ -9,4 +14,4 @@ We created a CleanSlate theme that contains a new set of [brand patterns](http:/
 
 ## Drawbacks
 
-The Super Theme will never be as fast as a custom theme made with [Brand Patterns](http://patterns.wvu.edu/). There is extra logic and a heavier CSS file in the Super Theme, as styles for all patterns are loaded no matter what. When using the Super Theme, there is a slight tradeoff between performance and convenience.
+The Super Theme will never be as fast as a custom theme made with [Brand Patterns](http://patterns.wvu.edu/). There is extra logic and a heavier CSS file in the Super Theme, as styles for all patterns are loaded no matter what. When using the Super Theme, there is a tradeoff between performance and convenience.
