@@ -117,7 +117,7 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       <td>
         <code>bgcolor_pentaptych</code>
       </td>
-      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/pentaptych">pentaptych pattern</a>.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/pentaptych">pentaptych</a> pattern.</td>
     </tr>
     <tr>
       <td>
@@ -135,25 +135,25 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       <td>
         <code>bgcolor_polyptych</code>
       </td>
-      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych">polyptych pattern</a>.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych">polyptych</a> pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_profiles</code>
       </td>
-      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-featurettes/profiles">profiles pattern</a>.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-featurettes/profiles">profiles</a> pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_profiles_index</code>
       </td>
-      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-profiles-index">profiles-index pattern</a>.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-profiles-index">profiles-index</a> pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_quadriptych</code>
       </td>
-      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/quadriptych">quadriptych pattern</a>.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/quadriptych">quadriptych</a> pattern.</td>
     </tr>
     <tr>
       <td>
@@ -185,7 +185,7 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       <td>
         <code>bgcolor_triptych</code>
       </td>
-      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/triptych">triptych pattern</a>.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/triptych">triptych</a> pattern.</td>
     </tr>
     <tr>
       <td>
@@ -203,7 +203,7 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       <td>
         <code>bgcolor_video</code>
       </td>
-      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-video">video pattern</a>.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-video">video</a> pattern.</td>
     </tr>
     <tr>
       <td>
