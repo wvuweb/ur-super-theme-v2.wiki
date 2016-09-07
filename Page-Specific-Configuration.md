@@ -2,7 +2,7 @@ Choose which patterns show up on a given page by simply entering the pattern nam
 
 In the custom data for each page, there are 10 “slots,” each designated to house a pattern. You can tell CleanSlate which pattern to use in each slot. Have as many or as few slots as you want (up to 10) and put them into whatever order you want.
 
-If you want to use the ```calendar-widget``` pattern, make sure to insert your feed using the [Calendar Event Feed](http://cleanslatecms.wvu.edu/how-to/content-publishing/advanced-editing/snippets/calendar-event-feed) snippet.
+NOTE: If you want to use the ```calendar-widget``` pattern, make sure to insert your feed using the [Calendar Event Feed](http://cleanslatecms.wvu.edu/how-to/content-publishing/advanced-editing/snippets/calendar-event-feed) snippet.
 
 <table>
   <tbody>
