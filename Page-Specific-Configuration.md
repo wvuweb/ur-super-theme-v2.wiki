@@ -13,7 +13,7 @@ In the custom data for each page, there are 10 “slots,” each designated to h
         <code>agenda_id</code>
       </td>
       <td>ID of the parent page for agenda items. Use the
-        <a href="https://cleanslate.wvu.edu/sites/533/pages/26786/editor" data-page-id="26786">event-agenda</a> pattern to loop through its children and pull data by day
+        <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-event-agenda">event-agenda</a> pattern to loop through its children and pull data by day
         and/or event.</td>
     </tr>
     <tr>
@@ -52,48 +52,48 @@ In the custom data for each page, there are 10 “slots,” each designated to h
         <code>bgcolor_adverts</code>
       </td>
       <td>Sets the background color for
-        <a href="https://cleanslate.wvu.edu/sites/533/pages/26760/editor" data-page-id="26760">adverts</a> pattern.</td>
+        <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-adverts">adverts</a> pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_backpage</code>
       </td>
       <td>Sets the background color for
-        <a href="https://cleanslate.wvu.edu/sites/533/pages/26813/editor" data-page-id="26813">backpage</a> pattern.</td>
+        <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-backpage">backpage</a> pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_calendar_widget</code>
       </td>
       <td>Sets the background color for
-        <a href="https://cleanslate.wvu.edu/sites/533/pages/26276/editor" data-page-id="26276">calendar-widget</a> pattern.</td>
+        <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-calendar-widget">calendar-widget</a> pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_diptych</code>
       </td>
       <td>Sets the background color for
-        <a href="https://cleanslate.wvu.edu/sites/533/pages/26273/editor" data-page-id="26273">diptych</a> pattern.</td>
+        <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/wvu-diptych">diptych</a> pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_diptych_2</code>
       </td>
       <td>Sets the background color for
-        <a href="https://cleanslate.wvu.edu/sites/533/pages/26273/editor" data-page-id="26273">diptych-2</a> pattern.</td>
+        diptych-2 pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_diptych_3</code>
       </td>
       <td>Sets the background color for
-        <a href="https://cleanslate.wvu.edu/sites/533/pages/26273/editor" data-page-id="26273">diptych-3</a> pattern.</td>
+        diptych-3 pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_featurettes</code>
       </td>
-      <td>Sets the background color for featurettes pattern.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-featurettes">featurettes pattern</a>.</td>
     </tr>
     <tr>
       <td>
@@ -105,19 +105,19 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       <td>
         <code>bgcolor_gallery</code>
       </td>
-      <td>Sets the background color for gallery pattern.</td>
+      <td>Sets the background color for <a hre="http://supertheme.sandbox.wvu.edu/patterns/wvu-gallery">gallery</a> pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_lede_text</code>
       </td>
-      <td>Sets the background color for lede-text pattern.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-lede-text">lede-text</a> pattern.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_pentaptych</code>
       </td>
-      <td>Sets the background color for pentaptych pattern.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/pentaptych">pentaptych pattern</a>.</td>
     </tr>
     <tr>
       <td>
@@ -135,25 +135,25 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       <td>
         <code>bgcolor_polyptych</code>
       </td>
-      <td>Sets the background color for polyptych pattern.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych">polyptych pattern</a>.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_profiles</code>
       </td>
-      <td>Sets the background color for profiles pattern.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-featurettes/profiles">profiles pattern</a>.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_profiles_index</code>
       </td>
-      <td>Sets the background color for profiles-index pattern.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-profiles-index">profiles-index pattern</a>.</td>
     </tr>
     <tr>
       <td>
         <code>bgcolor_quadriptych</code>
       </td>
-      <td>Sets the background color for quadriptych pattern.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/quadriptych">quadriptych pattern</a>.</td>
     </tr>
     <tr>
       <td>
@@ -185,7 +185,7 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       <td>
         <code>bgcolor_triptych</code>
       </td>
-      <td>Sets the background color for triptych pattern.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-polyptych/triptych">triptych pattern</a>.</td>
     </tr>
     <tr>
       <td>
@@ -203,14 +203,7 @@ In the custom data for each page, there are 10 “slots,” each designated to h
       <td>
         <code>bgcolor_video</code>
       </td>
-      <td>Sets the background color for video pattern.</td>
-    </tr>
-    <tr>
-      <td>
-        <code>calendar_url_page</code>
-      </td>
-      <td>Sets url for calendar-feed. Overwrites <code>calendar-feed</code> in Site Properties
-        &gt; Data.</td>
+      <td>Sets the background color for <a href="http://supertheme.sandbox.wvu.edu/patterns/wvu-video">video pattern</a>.</td>
     </tr>
     <tr>
       <td>
