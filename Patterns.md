@@ -1,6 +1,8 @@
 These are the patterns available in the Super Theme. To use them type the name of
   the pattern into one of 10 "slots" on in&nbsp;each page's properties.
 
+To view available patterns, go [here](http://supertheme.sandbox.wvu.edu/) and browse through the Patterns menu. Each pattern page has instructions for use and relevant data attributes.
+
 ## Standard Patterns
 
 There is also a <code>slot_00_masthead</code> and a <code>slot_00_nav slot</code>  in the site settings where you define your masthead and nav.
@@ -17,5 +19,3 @@ There are also <code>default_content_01</code>, <code>default_content_02</code>,
 Some patterns may be used within editable regions. They have <code>--anywhere</code>  modifiers e.g. <code>featurettes--anywhere</code>. Do not use any pattern other
   than an --anywhere pattern, else your page will blow up and you will need to re-create
   it.
-
-To view available patterns, go [here](http://supertheme.sandbox.wvu.edu/) and browse through the Patterns menu. Each pattern page has instructions for use and relevant data attributes.
