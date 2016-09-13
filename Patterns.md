@@ -16,6 +16,4 @@ There are also <code>default_content_01</code>, <code>default_content_02</code>,
 
 ## Anywhere Patterns
 
-Some patterns may be used within editable regions. They have <code>--anywhere</code>  modifiers e.g. <code>featurettes--anywhere</code>. <span style="color: red; font-weight: bold;">Do not use any pattern other
-  than an --anywhere pattern, else your page will blow up and you will need to re-create
-  it.</span>
+Some patterns may be used within editable regions. They have <code>--anywhere</code>  modifiers e.g. <code>featurettes--anywhere</code>. `**Do not use any pattern other than an --anywhere pattern, else your page will blow up and you will need to re-create it.**`
