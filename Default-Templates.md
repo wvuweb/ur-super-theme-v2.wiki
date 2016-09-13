@@ -4,7 +4,7 @@ Enter date, time, and description in the appropriate editable regions for an age
 
 ## Backpage
 
-This comes with a standard main content area and sidebar. Add whatever patterns you want above the main content area in ```slot_01``` - ```slot_03``` and whatever else you want below in ```slot_04``` - ```slot_10```. (http://supertheme.sandbox.wvu.edu/templates/back-page). If you want to get rid of the main content area, set ```backpage_main``` to ```false``` in the page properties. [View example]
+This comes with a standard main content area and sidebar. Add whatever patterns you want above the main content area in ```slot_01``` - ```slot_03``` and whatever else you want below in ```slot_04``` - ```slot_10```. If you want to get rid of the main content area, set ```backpage_main``` to ```false``` in the page properties. [View example](http://supertheme.sandbox.wvu.edu/templates/back-page).
 
 ## Blank
 
