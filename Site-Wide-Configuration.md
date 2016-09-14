@@ -13,42 +13,42 @@ Go to your dashboard, then click Settings, then click the Data tab. The followin
         <code>apply_link_1</code>
       </td>
       <td>Use this if you want colored buttons to show up in either your masthead or
-        nav bar (use ```masthead--buttons``` or ```nav--buttons```). This is the text of the button.</td>
+        nav bar (use <code>masthead--buttons</code> or <code>nav--buttons</code>). This is the text of the button.</td>
     </tr>
     <tr>
       <td>
         <code>apply_link_1_url</code>
       </td>
       <td>Use this if you want colored buttons to show up in either your masthead or
-        nav bar (use ```masthead--buttons``` or ```nav--buttons```). This is the URL&nbsp;of the button.</td>
+        nav bar (use <code>masthead--buttons</code> or <code>nav--buttons</code>). This is the URL&nbsp;of the button.</td>
     </tr>
     <tr>
       <td>
         <code>apply_link_2</code>
       </td>
       <td>Use this if you want colored buttons to show up in either your masthead or
-        nav bar (use ```masthead--buttons``` or ```nav--buttons```). This is the text of the button.</td>
+        nav bar (use <code>masthead--buttons</code> or <code>nav--buttons</code>). This is the text of the button.</td>
     </tr>
     <tr>
       <td>
         <code>apply_link_2_url</code>
       </td>
       <td>Use this if you want colored buttons to show up in either your masthead or
-        nav bar (use ```masthead--buttons``` or ```nav--buttons```). This is the text of the button.</td>
+        nav bar (use <code>masthead--buttons</code> or <code>nav--buttons</code>). This is the text of the button.</td>
     </tr>
     <tr>
       <td>
         <code>apply_link_3</code>
       </td>
       <td>Use this if you want colored buttons to show up in either your masthead or
-        nav bar (use ```masthead--buttons``` or ```nav--buttons```). This is the text of the button.</td>
+        nav bar (use <code>masthead--buttons</code> or <code>nav--buttons</code>). This is the text of the button.</td>
     </tr>
     <tr>
       <td>
         <code>apply_link_3_url</code>
       </td>
       <td>Use this if you want colored buttons to show up in either your masthead or
-        nav bar (use ```masthead--buttons``` or ```nav--buttons```). This is the text of the button.</td>
+        nav bar (use <code>masthead--buttons</code> or <code>nav--buttons</code>). This is the text of the button.</td>
     </tr>
     <tr>
       <td>
