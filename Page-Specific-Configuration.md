@@ -357,14 +357,14 @@ In the custom data for each page, there are 10 “slots,” each designated to h
         <code>thumbnail_url</code>
       </td>
       <td>The URL of the image you wish to use as the page’s thumbnail when it gets pulled
-        into a featurette or advert. Also gets pulled in when sharing on social media. Do not use the full URL of the image, however. Your URL will look like this: ```http://supertheme.sandbox.wvu.edu/files/d/8bb6c9ef-41e9-4528-b6ba-91cda89c597c/27518a0052xx.jpg``` but you need to omit the ```d/``` and whatever is after the trailing slash (including the slash), in this case ```/27518a0052xx.jpg```. So you would paste in ```http://supertheme.sandbox.wvu.edu/files/8bb6c9ef-41e9-4528-b6ba-91cda89c597c```.</td>
+        into a featurette or advert. Also gets pulled in when sharing on social media. Do not use the full URL of the image, however. Your URL will look like this: <code>http://supertheme.sandbox.wvu.edu/files/d/8bb6c9ef-41e9-4528-b6ba-91cda89c597c/27518a0052xx.jpg</code> but you need to omit the <code>d/</code> and whatever is after the trailing slash (including the slash), in this case <code>/27518a0052xx.jpg</code>. So you would paste in <code>http://supertheme.sandbox.wvu.edu/files/8bb6c9ef-41e9-4528-b6ba-91cda89c597c</code>.</td>
     </tr>
     <tr>
       <td>
         <code>thumbnail_url_sq</code>
       </td>
       <td>The URL of the image you wish to use as the page’s thumbnail when it gets pulled
-        into a profile or testimonial. Do not use the full URL of the image, however. Your URL will look like this: ```http://supertheme.sandbox.wvu.edu/files/d/8bb6c9ef-41e9-4528-b6ba-91cda89c597c/27518a0052xx.jpg``` but you need to omit the ```d/``` and whatever is after the trailing slash (including the slash), in this case ```/27518a0052xx.jpg```. So you would paste in ```http://supertheme.sandbox.wvu.edu/files/8bb6c9ef-41e9-4528-b6ba-91cda89c597c```.</td>
+        into a profile or testimonial. Do not use the full URL of the image, however. Your URL will look like this: <code>http://supertheme.sandbox.wvu.edu/files/d/8bb6c9ef-41e9-4528-b6ba-91cda89c597c/27518a0052xx.jpg</code> but you need to omit the <code>d/</code> and whatever is after the trailing slash (including the slash), in this case <code>/27518a0052xx.jpg</code>. So you would paste in <code>http://supertheme.sandbox.wvu.edu/files/8bb6c9ef-41e9-4528-b6ba-91cda89c597c</code>.</td>
     </tr>
   </tbody>
 </table>
