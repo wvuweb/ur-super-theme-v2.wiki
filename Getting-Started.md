@@ -1,4 +1,4 @@
-Below are basic instructions to get a site configured, along with creating/configuring a basic home page and back page. It should show you the basic concept of how the Super Theme works. 
+Below are basic instructions to get a site configured, along with creating/configuring a basic home page and back page. It should show you the basic concept of how the Super Theme works. Make sure you have already [requested a site](http://cleanslatecms.wvu.edu/how-to/theme-development/getting-started-guide/request) and let us know you want to use the Super Theme in the comments.
 
 To see all available patterns + configuration options, check out the [demo](https://supertheme.sandbox.wvu.edu) site.
 
