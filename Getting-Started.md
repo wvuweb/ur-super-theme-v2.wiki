@@ -22,6 +22,6 @@ There are lots of other options. See [here](https://github.com/wvuweb/ur-super-t
 
 1. Create a page using the Backpage template.
 2. Repeat the same steps outlined above for configuring a home page.
-3. Note that ```slot_01``` - ```slot_03``` appear above the main body content, whereas ```slot_04``` - ```slot_10``` will appear after the main body content. If you want to ditch either the back page header or main body content, set ```backpage_header``` and/or ```backpage_main``` to ```false```.
+3. Note that ```slot_01``` - ```slot_03``` appear above the main body content, whereas ```slot_04``` - ```slot_10``` will appear below the main body content. If you want to ditch either the back page header or main body content, set ```backpage_header``` and/or ```backpage_main``` to ```false```.
 
 There are lots of other options. See [here](https://github.com/wvuweb/ur-super-theme-v2/wiki/Page-Specific-Configuration).
