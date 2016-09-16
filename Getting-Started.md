@@ -18,7 +18,7 @@ There are lots of other options. [See here](https://github.com/wvuweb/ur-super-t
 2. Insert a pattern in one of the slots. Scroll down to ```slot_0``` and type in the name of a pattern e.g. ```hero```.
 3. Repeat step 2 for as many patterns as you want. There are 10 available slots.
 
-### Configure a back page
+## Configure a back page
 
 1. Create a page using the Backpage template.
 2. Repeat the same steps outlined above for configuring a home page.
