@@ -10,7 +10,7 @@ To see all available patterns + configuration options, check out the [demo](http
 4. Set up any default content. These are patterns you want to display at the bottom of your pages _on every page_. Use ```sitewide``` patterns to do this e.g. ```action-hero--sitewide```. Type the name of the pattern(s) in ```default_content_01`` - ```default_content_03```.
 5. Set up your social media links. These will appear in either the ```masthead--social```, ```nav--social```, or ```social-media``` patterns, if you choose to use them. Enter the URL of each respective social media account in the appropriate field e.g. ```facebook_url```.
 
-There are lots of other options. [See here](https://github.com/wvuweb/ur-super-theme-v2/wiki/Site-Wide-Configuration).
+There are lots of other options. See [here](https://github.com/wvuweb/ur-super-theme-v2/wiki/Site-Wide-Configuration).
 
 ## Configure a home page
 
