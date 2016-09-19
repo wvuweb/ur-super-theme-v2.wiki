@@ -2,9 +2,13 @@ We created a CleanSlate theme that contains a new set of [brand patterns](http:/
 
 ## Who is this primarily for?
 
-1. This is for Professional Technologists. It is meant for Prof. Techs. to get a site up quickly and configure for a client. This is not for average content editors. Content editors should follow the pattern instructions that display in Edit Mode.
-2. If you need to get a site up quickly and your needs closely match the available patterns in the Super Theme. Using the Super Theme will not only make it faster to build the site, but speed up approval process (see below). 
-3. If you don't have the technical knowledge or resources to build a custom site using [Brand Patterns](https://patterns.wvu.edu).
+1. This is for Professional Technologists. It is meant for Prof. Techs. to get a site up quickly and configure for a client. This is not for average content editors.
+2. Prof. Techs. who need to get a site up quickly and your needs closely match the available patterns in the Super Theme. Using the Super Theme will not only make it faster to build the site, but speed up approval process (see below).
+3. Prof. Techs. who don't have the technical knowledge or resources to build a custom site using [Brand Patterns](https://patterns.wvu.edu).
+
+## Who is this not for?
+
+1. Average content editors. Whether you use the Super Theme or build a custom theme from scratch, normal content editors should not know the difference. The Prof. Tech. configures the theme for the content editors. When editing content, content editors should follow the pattern instructions that display in Edit Mode.
 
 ## How this works:
 
