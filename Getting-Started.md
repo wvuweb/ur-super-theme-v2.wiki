@@ -15,7 +15,7 @@ There are lots of other options. See [here](https://github.com/wvuweb/ur-super-t
 ## Configure a home page
 
 1. Under Pages, pick your home page e.g. Home and edit the Properties. Click on Custom Data.
-2. Insert a pattern in one of the slots. Scroll down to ```slot_0``` and type in the name of a pattern e.g. ```hero```.
+2. Insert a pattern in one of the slots. Scroll down to ```slot_01``` and type in the name of a pattern e.g. ```hero```.
 3. Repeat step 2 for as many patterns as you want. There are 10 available slots.
 
 ## Configure a back page
