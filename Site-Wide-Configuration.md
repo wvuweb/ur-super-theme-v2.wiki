@@ -104,7 +104,7 @@ Go to your dashboard, then click Settings, then click the Data tab. The followin
       <td>
         <code>has_standard_footer</code>
       </td>
-      <td>Set to <code>false</code> if you wish to get rid of the footer. If you wish to add a custom footer, set ```default_content_03``` to ```footer--custom```.</td>
+      <td>Set to <code>false</code> if you wish to get rid of the footer. If you wish to add a custom footer, set <code>default_content_03</code> to <code>footer--custom</code>.</td>
     </tr>
     <tr>
       <td>
