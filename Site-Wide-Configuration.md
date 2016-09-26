@@ -102,6 +102,12 @@ Go to your dashboard, then click Settings, then click the Data tab. The followin
     </tr>
     <tr>
       <td>
+        <code>has_standard_footer</code>
+      </td>
+      <td>Set to <code>false</code> if you wish to get rid of the footer. If you wish to add a custom footer, set ```default_content_03``` to ```footer--custom```.</td>
+    </tr>
+    <tr>
+      <td>
         <code>hide_instructions</code>
       </td>
       <td>Set to <code>true</code> if you do not want pattern instructions to show up
