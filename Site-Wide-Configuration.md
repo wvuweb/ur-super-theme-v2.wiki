@@ -58,6 +58,24 @@ Go to your dashboard, then click Settings, then click the Data tab. The followin
     </tr>
     <tr>
       <td>
+        <code>bgcolor_quicklinks_sitewide</code>
+      </td>
+      <td>Set your quicklinks color here.</td>
+    </tr>
+    <tr>
+      <td>
+        <code>bgcolor_supernav_sitewide</code>
+      </td>
+      <td>Set your super-nav color here.</td>
+    </tr>
+    <tr>
+      <td>
+        <code>bgcolor_video_sitewide</code>
+      </td>
+      <td>Set your video color here.</td>
+    </tr>
+    <tr>
+      <td>
         <code>calendar_url</code>
       </td>
       <td>URL for calendar feed.</td>
